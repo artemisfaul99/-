@@ -1,0 +1,13 @@
+:root{--bg:#f5f7fb;--card:#fff;--accent:#2b6cf6;--muted:#666}
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;background:var(--bg);color:#111;margin:0;padding:20px}
+.container{max-width:720px;margin:0 auto}
+h1{margin-top:0}
+.card{background:var(--card);padding:16px;border-radius:12px;margin:12px 0;box-shadow:0 6px 18px rgba(20,30,60,0.06)}
+label{display:block;margin:8px 0}
+input[type="date"],input[type="number"]{width:100%;padding:8px;border-radius:8px;border:1px solid #e3e8f0}
+button{background:var(--accent);color:#fff;border:none;padding:10px 14px;border-radius:8px;cursor:pointer}
+button#clearData{background:#e53e3e}
+#stats table{width:100%;border-collapse:collapse}
+#stats th,#stats td{padding:8px;border-bottom:1px solid #f0f3fb;text-align:left}
+.muted{color:var(--muted)}
+footer{margin-top:18px;text-align:center;color:var(--muted);font-size:13px}

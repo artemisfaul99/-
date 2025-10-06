@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Calorie Deficit Tracker</title>
+  <link rel="manifest" href="/manifest.json" />
+  <link rel="stylesheet" href="app.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Калькулятор дефицита калорий</h1>
+    <section class="card">
+      <h2>Ввод дня</h2>
+      <form id="entryForm">
+        <label>Дата: <input type="date" id="date" required></label>
+        <label>Употреблено (ккал): <input type="number" id="consumed" min="0" required></label>
+        <label>Сожжено (ккал): <input type="number" id="burned" min="0" required></label>
+        <button type="submit">Сохранить</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Настройки</h2>
+      <label>Ожидаемая ежедневная активность (ккал) для будущих дней:
+        <input type="number" id="expectedBurn" min="0" placeholder="если пусто — используется среднее из введённых значений">
+      </label>
+      <button id="clearData">Очистить все данные</button>
+    </section>
+
+    <section class="card">
+      <h2>Статистика недели (Пн–Вс)</h2>
+      <div id="stats"></div>
+    </section>
+
+    <section class="card">
+      <h2>Рекомендации на оставшиеся дни недели</h2>
+      <div id="recommendations"></div>
+    </section>
+
+    <footer>
+      <small>Данные хранятся локально в браузере. PWA-ready — можно установить на iPhone через Safari (добавить на главный экран).</small>
+    </footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
